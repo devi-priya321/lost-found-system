@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<h2>Lost & Found System</h2>
+
+<button onclick="logout()">Logout</button>
+
+<select id="type">
+    <option value="Lost">Lost</option>
+    <option value="Found">Found</option>
+</select>
+
+<input type="text" id="item" placeholder="Item Name">
+<input type="text" id="desc" placeholder="Description">
+<input type="text" id="contact" placeholder="Contact">
+<input type="file" id="image">
+
+<br>
+
+<button onclick="addItem()">Submit</button>
+<button onclick="updateItem()">Update</button>
+<button onclick="clearAll()">Clear All</button>
+
+<br><br>
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchItem()">
+
+<h4>Search History</h4>
+<ul id="history"></ul>
+
+<h3>Records</h3>
+<ul id="list"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
